@@ -1,0 +1,313 @@
+"""
+36チャネルの解釈データベース
+
+各チャネルの名前、回路、タイプ（Generated/Projected/Manifested）、説明を収録。
+"""
+
+CHANNEL_INTERPRETATIONS = {
+    # === Head ↔ Ajna ===
+    (64, 47): {
+        "name_en": "The Channel of Abstraction",
+        "name_ja": "抽象のチャネル",
+        "circuit": "Collective (Sensing/Abstract)",
+        "type": "Projected",
+        "description_ja": "混乱の中から意味を見出す精神的なプロセス。過去の経験を振り返り、パターンを認識して「気づき」に至るチャネル。多くのことを同時に考え、混沌の中から明晰さを生む。",
+        "description_en": "A mental process of finding meaning from confusion. A channel that reflects on past experiences, recognizes patterns, and arrives at realization.",
+    },
+    (61, 24): {
+        "name_en": "The Channel of Awareness",
+        "name_ja": "気づきのチャネル",
+        "circuit": "Individual (Knowing)",
+        "type": "Projected",
+        "description_ja": "突然変異的な知識と内なる真実のチャネル。神秘的なインスピレーションが頭に降りてきて、それを合理化しようとする反復的なプロセス。「知っている」という個人的な確信。",
+        "description_en": "Channel of mutative knowledge and inner truth. A repetitive process where mystical inspiration descends and is rationalized. Personal conviction of 'knowing.'",
+    },
+    (63, 4): {
+        "name_en": "The Channel of Logic",
+        "name_ja": "論理のチャネル",
+        "circuit": "Collective (Logic)",
+        "type": "Projected",
+        "description_ja": "論理的な疑問から答えを公式化するチャネル。「本当にそうなのか？」という疑いから始まり、論理的なパターンを見出して答えに至る。科学的思考の基盤。",
+        "description_en": "A channel that formulates answers from logical questions. Starting from doubt, it finds logical patterns to arrive at answers. The foundation of scientific thinking.",
+    },
+    # === Ajna ↔ Throat ===
+    (17, 62): {
+        "name_en": "The Channel of Acceptance",
+        "name_ja": "受容のチャネル",
+        "circuit": "Collective (Logic)",
+        "type": "Projected",
+        "description_ja": "論理的な意見を詳細に表現するチャネル。パターンを認識し、それを言葉で正確に述べる力。組織力と論理的な思考を言語化する能力。",
+        "description_en": "A channel for expressing logical opinions in detail. The power to recognize patterns and state them precisely in words. The ability to verbalize organizational skill and logical thinking.",
+    },
+    (43, 23): {
+        "name_en": "The Channel of Structuring",
+        "name_ja": "構造化のチャネル",
+        "circuit": "Individual (Knowing)",
+        "type": "Projected",
+        "description_ja": "個人的な洞察をシンプルな言葉に変換するチャネル。独自の知識や気づきを他者が理解できる形で表現する力。突然変異的なアイデアの伝達者。",
+        "description_en": "A channel that converts personal insight into simple words. The power to express unique knowledge in a form others can understand. Communicator of mutative ideas.",
+    },
+    (11, 56): {
+        "name_en": "The Channel of Curiosity",
+        "name_ja": "好奇心のチャネル",
+        "circuit": "Collective (Sensing/Abstract)",
+        "type": "Projected",
+        "description_ja": "アイデアを刺激的な物語として語るチャネル。多様なアイデアを集め、それを他者にとって魅力的な語りに変換する力。教師やストーリーテラーの才能。",
+        "description_en": "A channel for telling ideas as stimulating stories. The power to gather diverse ideas and convert them into compelling narratives. The talent of teachers and storytellers.",
+    },
+    # === Throat ↔ Solar Plexus ===
+    (35, 36): {
+        "name_en": "The Channel of Transitoriness",
+        "name_ja": "移ろいのチャネル",
+        "circuit": "Collective (Sensing/Abstract)",
+        "type": "Generated",
+        "description_ja": "新しい経験への渇望と感情的な危機を通じた成長のチャネル。多くの異なる経験を求め、その過程で感情的な深みと知恵を獲得する。人生は冒険。",
+        "description_en": "A channel of craving for new experiences and growth through emotional crisis. Seeking many different experiences, gaining emotional depth and wisdom in the process.",
+    },
+    (12, 22): {
+        "name_en": "The Channel of Openness",
+        "name_ja": "開放のチャネル",
+        "circuit": "Individual (Knowing)",
+        "type": "Manifested",
+        "description_ja": "感情の波を通じた個人的な表現のチャネル。正しいムードの時に深い感情を言葉や芸術として表現する力。社会的変容をもたらすカリスマ性。",
+        "description_en": "A channel of personal expression through the emotional wave. The power to express deep emotions through words or art when in the right mood. Charisma that brings social transformation.",
+    },
+    # === Throat ↔ Heart/Ego ===
+    (45, 21): {
+        "name_en": "The Channel of Money",
+        "name_ja": "マネーラインのチャネル",
+        "circuit": "Tribal (Ego)",
+        "type": "Manifested",
+        "description_ja": "物質的な世界をコントロールし資源を管理するチャネル。「私のもの」という所有欲と、それを守り維持する意志力。物質的なリーダーシップ。",
+        "description_en": "A channel for controlling the material world and managing resources. Possessiveness of 'mine' and the willpower to protect and maintain it. Material leadership.",
+    },
+    # === Throat ↔ G Center ===
+    (8, 1): {
+        "name_en": "The Channel of Inspiration",
+        "name_ja": "インスピレーションのチャネル",
+        "circuit": "Individual (Centering)",
+        "type": "Projected",
+        "description_ja": "独自のクリエイティブな自己表現のチャネル。「私はこれができる」と「創造的な自己表現」が結びついた力。個人の貢献を通じてロールモデルとなる。",
+        "description_en": "A channel of unique creative self-expression. The power combining 'I can contribute this' with 'creative self-expression.' Becoming a role model through personal contribution.",
+    },
+    (31, 7): {
+        "name_en": "The Channel of The Alpha",
+        "name_ja": "アルファのチャネル",
+        "circuit": "Collective (Logic)",
+        "type": "Projected",
+        "description_ja": "民主的リーダーシップのチャネル。未来への論理的なビジョンを持ち、それを言語化する能力。選ばれた時にのみ、集合体を正しい方向に導く。",
+        "description_en": "A channel of democratic leadership. The ability to hold a logical vision for the future and articulate it. Guiding the collective in the right direction only when chosen.",
+    },
+    (33, 13): {
+        "name_en": "The Channel of the Prodigal",
+        "name_ja": "放蕩息子のチャネル",
+        "circuit": "Collective (Sensing/Abstract)",
+        "type": "Projected",
+        "description_ja": "過去の経験を聞き、記憶し、語り継ぐチャネル。人々の秘密を聞く力と、経験を物語として後世に伝える使命。歴史の語り部。",
+        "description_en": "A channel for listening to past experiences, memorizing them, and passing them on. The power to hear people's secrets and the mission to pass experiences as stories to posterity.",
+    },
+    (20, 10): {
+        "name_en": "The Channel of Awakening",
+        "name_ja": "覚醒のチャネル",
+        "circuit": "Individual (Integration)",
+        "type": "Projected",
+        "description_ja": "自分らしい振る舞いを「今この瞬間」に表現するチャネル。自己愛と存在の覚醒。ありのままの自分を生きることで、他者の覚醒を促す力。",
+        "description_en": "A channel for expressing authentic behavior in the present moment. Self-love and awakening of being. The power to inspire others' awakening by living as one truly is.",
+    },
+    # === Throat ↔ Spleen ===
+    (16, 48): {
+        "name_en": "The Channel of the Wavelength",
+        "name_ja": "波長のチャネル",
+        "circuit": "Collective (Logic)",
+        "type": "Projected",
+        "description_ja": "深い知識を熟練した才能として表現するチャネル。繰り返しの練習を通じて深い知識をマスタリーに変え、それを表現する力。",
+        "description_en": "A channel for expressing deep knowledge as skilled talent. The power to turn deep knowledge into mastery through repeated practice and express it.",
+    },
+    (57, 20): {
+        "name_en": "The Channel of the Brainwave",
+        "name_ja": "ひらめきのチャネル",
+        "circuit": "Individual (Integration)",
+        "type": "Manifested",
+        "description_ja": "直感的な気づきを即座に言葉や行動に変換するチャネル。今この瞬間の直感が、瞬間的に表現される。存在の力と生存の知恵の融合。",
+        "description_en": "A channel that instantly converts intuitive awareness into words or action. Present-moment intuition expressed instantaneously. A fusion of existential power and survival wisdom.",
+    },
+    # === Throat ↔ Sacral ===
+    (34, 20): {
+        "name_en": "The Channel of Charisma",
+        "name_ja": "カリスマのチャネル",
+        "circuit": "Individual (Integration)",
+        "type": "Generated/Manifested",
+        "description_ja": "仙骨の純粋な力が即座に行動として表現されるチャネル。マニフェスティング・ジェネレーターの典型的なチャネルで、忙しさと行動力のエネルギー。",
+        "description_en": "A channel where pure sacral power is instantly expressed as action. A typical Manifesting Generator channel, with energy for busyness and action.",
+    },
+    # === Heart/Ego ↔ G Center ===
+    (51, 25): {
+        "name_en": "The Channel of Initiation",
+        "name_ja": "イニシエーションのチャネル",
+        "circuit": "Individual (Centering)",
+        "type": "Projected",
+        "description_ja": "衝撃を通じて精神的な目覚めをもたらすチャネル。自己の精神と競争のエネルギーが結びつき、ショックを受けても立ち上がる力。スピリチュアルな戦士。",
+        "description_en": "A channel that brings spiritual awakening through shock. Combining the spirit of the self with competitive energy, the power to rise after being shocked. A spiritual warrior.",
+    },
+    # === Heart/Ego ↔ Spleen ===
+    (26, 44): {
+        "name_en": "The Channel of Surrender",
+        "name_ja": "降伏のチャネル",
+        "circuit": "Tribal (Ego)",
+        "type": "Projected",
+        "description_ja": "過去のパターンを活用して説得し、部族の物質的繁栄を確保するチャネル。セールスマンの才能と記憶のパターン認識が結びついた商才。",
+        "description_en": "A channel for leveraging past patterns to persuade and ensure tribal material prosperity. Business acumen combining sales talent with pattern recognition from memory.",
+    },
+    # === Heart/Ego ↔ Solar Plexus ===
+    (40, 37): {
+        "name_en": "The Channel of Community",
+        "name_ja": "コミュニティのチャネル",
+        "circuit": "Tribal (Ego)",
+        "type": "Generated",
+        "description_ja": "家族やコミュニティの絆を維持するチャネル。仕事と家庭の間のバーゲン（取引）。一人の時間と帰属の必要性のバランス。部族の基盤。",
+        "description_en": "A channel for maintaining family and community bonds. The bargain between work and home. Balancing the need for alone time and belonging. The tribal foundation.",
+    },
+    # === G Center ↔ Sacral ===
+    (5, 15): {
+        "name_en": "The Channel of Rhythms",
+        "name_ja": "リズムのチャネル",
+        "circuit": "Collective (Logic)",
+        "type": "Generated",
+        "description_ja": "自然のリズムに従って生きるチャネル。個人の固定リズムと人類の多様なリズムへの愛が結びつき、普遍的な流れの中で生きる力。",
+        "description_en": "A channel for living according to natural rhythms. Combining individual fixed rhythms with love for humanity's diverse rhythms, the power to live within the universal flow.",
+    },
+    (14, 2): {
+        "name_en": "The Channel of the Beat",
+        "name_ja": "ビートのチャネル",
+        "circuit": "Individual (Centering)",
+        "type": "Generated",
+        "description_ja": "豊かさの方向性を持つチャネル。正しい方向に向かった時、物質的な資源が豊かに流れる。個人の力と方向性の統合。",
+        "description_en": "A channel with direction toward abundance. When heading in the right direction, material resources flow abundantly. Integration of individual power and direction.",
+    },
+    (29, 46): {
+        "name_en": "The Channel of Discovery",
+        "name_ja": "発見のチャネル",
+        "circuit": "Collective (Sensing/Abstract)",
+        "type": "Generated",
+        "description_ja": "コミットメントと身体の幸運のチャネル。「はい」と言って飛び込むことで、正しい場所に正しい時にいることになる。経験を通じた発見。",
+        "description_en": "A channel of commitment and bodily fortune. By saying 'yes' and diving in, one ends up in the right place at the right time. Discovery through experience.",
+    },
+    (10, 34): {
+        "name_en": "The Channel of Exploration",
+        "name_ja": "探求のチャネル",
+        "circuit": "Individual (Integration)",
+        "type": "Generated",
+        "description_ja": "自分らしい振る舞いを強大な力で追求するチャネル。自己愛と仙骨の力が結びつき、自分の信念に従って行動する力。",
+        "description_en": "A channel for pursuing authentic behavior with great power. Self-love and sacral power combine, enabling action according to one's convictions.",
+    },
+    # === G Center ↔ Spleen ===
+    (10, 57): {
+        "name_en": "The Channel of Perfected Form",
+        "name_ja": "完成された形のチャネル",
+        "circuit": "Individual (Integration)",
+        "type": "Projected",
+        "description_ja": "直感的な振る舞いのチャネル。自己の振る舞いが直感的な明晰さに基づいて自然に完成された形をとる。存在そのものが美しい。",
+        "description_en": "A channel of intuitive behavior. Self-behavior naturally takes perfected form based on intuitive clarity. Being itself is beautiful.",
+    },
+    # === Sacral ↔ Solar Plexus ===
+    (59, 6): {
+        "name_en": "The Channel of Intimacy",
+        "name_ja": "親密のチャネル",
+        "circuit": "Tribal (Defense)",
+        "type": "Generated",
+        "description_ja": "感情的な親密さと生殖のチャネル。オーラの壁を突破して感情的な絆を形成する力。部族の継続と親密な関係性の基盤。",
+        "description_en": "A channel of emotional intimacy and reproduction. The power to break through auric walls and form emotional bonds. The foundation for tribal continuity and intimate relationships.",
+    },
+    # === Sacral ↔ Spleen ===
+    (27, 50): {
+        "name_en": "The Channel of Preservation",
+        "name_ja": "保存のチャネル",
+        "circuit": "Tribal (Defense)",
+        "type": "Generated",
+        "description_ja": "養育と部族の価値観を守るチャネル。子どもや弱者を育み保護する本能と、部族の法や価値観を維持する責任感の統合。",
+        "description_en": "A channel for nurturing and preserving tribal values. Integration of the instinct to nurture and protect children/the vulnerable with responsibility for maintaining tribal laws and values.",
+    },
+    (34, 57): {
+        "name_en": "The Channel of Power",
+        "name_ja": "力のチャネル",
+        "circuit": "Individual (Integration)",
+        "type": "Generated",
+        "description_ja": "直感に導かれた純粋な力のチャネル。仙骨の強大な力が脾臓の直感に基づいて行使される。人間として最も力強い原型の一つ。",
+        "description_en": "A channel of pure power guided by intuition. Mighty sacral power exercised based on splenic intuition. One of the most powerful human archetypes.",
+    },
+    # === Sacral ↔ Root ===
+    (3, 60): {
+        "name_en": "The Channel of Mutation",
+        "name_ja": "変異のチャネル",
+        "circuit": "Individual (Knowing)",
+        "type": "Generated",
+        "description_ja": "突然変異的な変化のチャネル。制限と混沌の中から全く新しいものを生み出す力。変異は予測不可能で、パルス的に起こる。",
+        "description_en": "A channel of mutative change. The power to create something entirely new from limitation and chaos. Mutation is unpredictable and occurs in pulses.",
+    },
+    (42, 53): {
+        "name_en": "The Channel of Maturation",
+        "name_ja": "成熟のチャネル",
+        "circuit": "Collective (Sensing/Abstract)",
+        "type": "Generated",
+        "description_ja": "経験のサイクルを開始し完了するチャネル。新しいことを始めるプレッシャーと、それを完了させるエネルギーの統合。成熟の全プロセス。",
+        "description_en": "A channel for starting and completing experiential cycles. Integration of pressure to start new things with energy to complete them. The full process of maturation.",
+    },
+    (9, 52): {
+        "name_en": "The Channel of Concentration",
+        "name_ja": "集中のチャネル",
+        "circuit": "Collective (Logic)",
+        "type": "Generated",
+        "description_ja": "集中力と静止のチャネル。エネルギーを一点に集中させ、細部に注意を払いながら物事に没頭する力。論理的な集中力の極致。",
+        "description_en": "A channel of concentration and stillness. The power to focus energy on one point and immerse oneself in things while paying attention to details. The pinnacle of logical concentration.",
+    },
+    # === Root ↔ Spleen ===
+    (54, 32): {
+        "name_en": "The Channel of Transformation",
+        "name_ja": "変容のチャネル",
+        "circuit": "Tribal (Ego)",
+        "type": "Projected",
+        "description_ja": "野心と持続性のチャネル。物質的な上昇への野心が、何が持続するかを見極める本能と結びつく。ビジネスでの成功と変容の力。",
+        "description_en": "A channel of ambition and endurance. Ambition for material ascent combined with the instinct to discern what will endure. The power for business success and transformation.",
+    },
+    (38, 28): {
+        "name_en": "The Channel of Struggle",
+        "name_ja": "闘争のチャネル",
+        "circuit": "Individual (Knowing)",
+        "type": "Projected",
+        "description_ja": "人生の意味のために闘うチャネル。反対に立ち向かう頑固さと、人生を賭けてゲームに挑む勇気の統合。個人の存在意義のための戦い。",
+        "description_en": "A channel for fighting for life's meaning. Integration of stubbornness against opposition with courage to stake one's life in the game. A fight for individual purpose.",
+    },
+    (58, 18): {
+        "name_en": "The Channel of Judgment",
+        "name_ja": "判断のチャネル",
+        "circuit": "Collective (Logic)",
+        "type": "Projected",
+        "description_ja": "生命力と修正のチャネル。喜びの追求と、パターンの欠陥を修正する直感が結びつく。より良い社会のために不完全さを指摘する力。",
+        "description_en": "A channel of vitality and correction. The pursuit of joy combined with intuition to correct pattern flaws. The power to point out imperfections for a better society.",
+    },
+    # === Root ↔ Solar Plexus ===
+    (19, 49): {
+        "name_en": "The Channel of Synthesis",
+        "name_ja": "統合のチャネル",
+        "circuit": "Tribal (Ego)",
+        "type": "Generated",
+        "description_ja": "基本的な欲求と革命的原則のチャネル。共同体のニーズへの敏感さと、受け入れ/拒絶の原則が結びつく。部族的な絆の革命。",
+        "description_en": "A channel of basic needs and revolutionary principles. Sensitivity to community needs combined with principles of acceptance/rejection. Revolution of tribal bonds.",
+    },
+    (39, 55): {
+        "name_en": "The Channel of Emoting",
+        "name_ja": "感情表現のチャネル",
+        "circuit": "Individual (Knowing)",
+        "type": "Generated",
+        "description_ja": "挑発とスピリットのチャネル。感情を刺激する挑発的なエネルギーと、感情的な豊かさが結びつく。感情の波を通じた個人の変容。",
+        "description_en": "A channel of provocation and spirit. Provocative energy that stimulates emotions combined with emotional abundance. Individual transformation through the emotional wave.",
+    },
+    (41, 30): {
+        "name_en": "The Channel of Recognition",
+        "name_ja": "認識のチャネル",
+        "circuit": "Collective (Sensing/Abstract)",
+        "type": "Generated",
+        "description_ja": "空想と感情的欲望のチャネル。新しい経験への期待と渇望が結びつく。人間の経験サイクルのエンジン。欲望が人生を動かす。",
+        "description_en": "A channel of fantasy and emotional desire. Anticipation of new experiences combined with craving. The engine of the human experiential cycle. Desire drives life.",
+    },
+}
